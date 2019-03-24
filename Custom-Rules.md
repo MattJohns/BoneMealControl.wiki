@@ -1,4 +1,4 @@
-It's possible to define your own rules for bonemeal transformations.  You can specify the type of blocks produced, a radius for the bonemeal effect and whether the new blocks should sit on the surface of the old blocks or fully replace them.
+It's possible to define your own rules for bone meal transformations.  You can specify the type of blocks produced, a radius for the bone meal effect and whether the new blocks should sit on the surface of the old blocks or fully replace them.
 
 You'll need an additional configuration file in JSON format (as outline below).  The file can be any name and should sit in the Minecraft config folder.  Enter the name of your JSON file in the `CustomFillFilename` field of the mod's configuration file (no quotes needed).
 
@@ -24,11 +24,11 @@ This is an example file that turns dirt into grass:
     }
 
 * `description` is not used by the mod, it is just for your own file documentation.
-* `targetBlockName` is the block you wish to use bonemeal on and replace.  Make sure the mod prefix is included or `minecraft:` if it's a vanilla block.
+* `targetBlockName` is the block you wish to use bone meal on and replace.  Make sure the mod prefix is included or `minecraft:` if it's a vanilla block.
 * `fillBlockName` replaces the original block.
-* `radius` defines the area that will be affected by the bonemeal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
-* `chance` sets the odds of a block being converted by the bonemeal.  It is specified as a decimal between 0.0 and 1.0.  When `radius` is used, `chance` will be applied separately for each block in the area.
-* `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bonemeal on grass where the block you are pointing at always has tall grass or a flower grow on it.
+* `radius` defines the area that will be affected by the bone meal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
+* `chance` sets the odds of a block being converted by the bone meal.  It is specified as a decimal between 0.0 and 1.0.  When `radius` is used, `chance` will be applied separately for each block in the area.
+* `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bone meal on grass where the block you are pointing at always has tall grass or a flower grow on it.
 * `surfaceIsFill` places it on the surface of the target block rather than replaces it.  For example if you want mushrooms to grow on mycelium you would use this option.  The block is not placed if there is anything in the way.
 * `aboveIsRequireTransparent` only places the block if there is a transparent block above it.  If there is a solid block directly above the target then it doesn't get replaced.  When `surfaceIsFill` is used then it has to be transparent 2 blocks above the target instead of 1.
 * `aboveIsRequireAir` same as `aboveIsRequireTransparent` except it only places the block if there is air above the target.
@@ -68,4 +68,4 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
 
 ***
 
-[Download example configuration](https://github.com/MattJohns/BonemealControl/tree/master/example%20configuration)
+[Download example configuration](https://github.com/MattJohns/BoneMealControl/tree/master/example%20configuration)
