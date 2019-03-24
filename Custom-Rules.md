@@ -2,6 +2,8 @@ It's possible to define your own rules for bonemeal transformations.  You can sp
 
 You'll need an additional configuration file in JSON format (as outline below).  The file can be any name and should sit in the Minecraft config folder.  Enter the name of your JSON file in the `CustomFillFilename` field of the mod's configuration file (no quotes needed).
 
+***
+
 This is an example file that turns dirt into grass:
 
     {
@@ -11,7 +13,7 @@ This is an example file that turns dirt into grass:
     			"description": "Turn dirt into grass",
     			"targetBlockName": "minecraft:dirt",
     			"fillBlockName": "minecraft:grass",
-    			"radius": 3.0,
+    			"radius": 1.0,
     			"chance": 1.0,
     			"centerIsAlwaysFill": true,
     			"surfaceIsFill": false,
@@ -30,3 +32,35 @@ This is an example file that turns dirt into grass:
 * `surfaceIsFill` places it on the surface of the target block rather than replace it.  For example if you want mushrooms to grow on mycelium you would use this option.  The block is not placed if there is anything in the way.
 * `aboveIsRequireTransparent` only places the block if there is a transparent block above it.  If there is a solid block directly above the target then it doesn't get replaced.  When `surfaceIsFill` is used then it has to be transparent 2 blocks above the target instead of 1.
 * `aboveIsRequireAir` same as `aboveIsRequireTransparent` except it only places the block if there is air above the target.
+
+***
+
+This example grows mushrooms on mycelium.  It shows an example where multiple rules are used for a target block.  It effectively does 2 passes, the first for red mushrooms then the 2nd pass for brown mushrooms.
+
+    {
+    	"list":
+    	[
+    		{
+    			"description": "Grow red mushrooms on mycelium",
+    			"targetBlockName": "minecraft:mycelium",
+    			"fillBlockName": "minecraft:red_mushroom",
+    			"radius": 3.0,
+    			"chance": 0.1,
+    			"centerIsAlwaysFill": false,
+    			"surfaceIsFill": true,
+    			"aboveIsRequireTransparent": false,
+    			"aboveIsRequireAir": false
+    		},
+    		{
+    			"description": "Grow brown mushrooms on mycelium",
+    			"targetBlockName": "minecraft:mycelium",
+    			"fillBlockName": "minecraft:brown_mushroom",
+    			"radius": 3.0,
+    			"chance": 0.1,
+    			"centerIsAlwaysFill": false,
+    			"surfaceIsFill": true,
+    			"aboveIsRequireTransparent": false,
+    			"aboveIsRequireAir": false
+    		}
+    	]
+    }
