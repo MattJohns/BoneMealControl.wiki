@@ -148,7 +148,7 @@ _Default: 0.5, Between 0.0 and 1.0_
 
 `CustomFillFilename`
 
-Json file that contains any custom bonemeal tranformations.  See wiki for format.  File should exist in main Minecraft configuration directory but you can also reference a subfolder.
+JSON file that contains any custom bonemeal tranformations.  See [custom rules](https://github.com/MattJohns/BonemealControl/wiki/Custom-Rules) for format.  File should exist in main Minecraft configuration directory but you can also reference a subfolder.
 
 _Default: [empty]_
 
@@ -164,7 +164,7 @@ _Default: false_
 
 `VineUpdateIncrement`
 
-Fixed amount of updates to grow the vine.  Each update has around 50% chance of growing a new vine but the rules are complicated so check the Minecraft wiki for details.
+Fixed amount of updates to grow the vine.  Each update has around 50% chance of growing a new vine but the rules are complicated so check the [Minecraft wiki](https://minecraft.gamepedia.com/Vines#Growth) for details.
 
 _Default: 3, Between 0 and 128_
 
