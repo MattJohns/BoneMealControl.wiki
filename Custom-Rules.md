@@ -64,3 +64,8 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
     		}
     	]
     }
+
+
+***
+
+[Download example configuration](https://github.com/MattJohns/BonemealControl/tree/master/example%20configuration)
