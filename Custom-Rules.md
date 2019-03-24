@@ -28,7 +28,7 @@ This is an example file that turns dirt into grass:
 * `fillBlockName` replaces the original block.
 * `radius` defines the area that will be affected by the bonemeal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
 * `chance` sets the odds of a block being converted by the bonemeal.  It is specified as a decimal between 0.0 and 1.0.  When `radius` is used, `chance` will be applied separately for each block in the area.
-* `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bonemeal on grass where the block you are pointing at always has tall grass or flower grow on it.
+* `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bonemeal on grass where the block you are pointing at always has tall grass or a flower grow on it.
 * `surfaceIsFill` places it on the surface of the target block rather than replace it.  For example if you want mushrooms to grow on mycelium you would use this option.  The block is not placed if there is anything in the way.
 * `aboveIsRequireTransparent` only places the block if there is a transparent block above it.  If there is a solid block directly above the target then it doesn't get replaced.  When `surfaceIsFill` is used then it has to be transparent 2 blocks above the target instead of 1.
 * `aboveIsRequireAir` same as `aboveIsRequireTransparent` except it only places the block if there is air above the target.
