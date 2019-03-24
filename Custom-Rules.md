@@ -5,10 +5,11 @@ You'll need an additional configuration file in JSON format (as outline below). 
 This is an example file that turns dirt into grass:
 
     {
-    	"list": [
+    	"list":
+    	[
     		{
     			"description": "Turn dirt into grass",
-        		"targetBlockName": "minecraft:dirt",
+    			"targetBlockName": "minecraft:dirt",
     			"fillBlockName": "minecraft:grass",
     			"radius": 3.0,
     			"chance": 1.0,
