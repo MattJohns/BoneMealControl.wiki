@@ -4,7 +4,7 @@ Once the mod is run for the first time a default configuration file is created i
 
 `PlantEnable`
 
-Enable bonemeal on farmland plants.
+Enable bone meal on farmland plants.
 
 _Default: false_
 
@@ -12,7 +12,7 @@ _Default: false_
 
 `SaplingEnable`
 
-Enable bonemeal on saplings.
+Enable bone meal on saplings.
 
 _Default: false_
 
@@ -20,7 +20,7 @@ _Default: false_
 
 `GrassEnable`
 
-Enable bonemeal on grass blocks.
+Enable bone meal on grass blocks.
 
 _Default: true_
 
@@ -28,7 +28,7 @@ _Default: true_
 
 `FlowerEnable`
 
-Enable bonemeal on flowers and tall grass.
+Enable bone meal on flowers and tall grass.
 
 _Default: true_
 
@@ -36,7 +36,7 @@ _Default: true_
 
 `MushroomEnable`
 
-Enable bonemeal on mushrooms.
+Enable bone meal on mushrooms.
 
 _Default: true_
 
@@ -44,7 +44,7 @@ _Default: true_
 
 `CocoaEnable`
 
-Enable bonemeal on cocoa.
+Enable bone meal on cocoa.
 
 _Default: true_
 
@@ -52,7 +52,7 @@ _Default: true_
 
 `CactusEnable`
 
-Enable bonemeal on cactus.
+Enable bone meal on cactus.
 
 _Default: false_
 
@@ -76,7 +76,7 @@ _Default: 8, Between 0 and 16_
 
 `ReedEnable`
 
-Enable bonemeal on sugarcane.
+Enable bone meal on sugarcane.
 
 _Default: false_
 
@@ -100,7 +100,7 @@ _Default: 8, Between 0 and 16_
 
 `WartEnable`
 
-Enable bonemeal on nether wart.
+Enable bone meal on nether wart.
 
 _Default: false_
 
@@ -124,7 +124,7 @@ _Default: 1, Between 0 and 3_
 
 `MelonEnable`
 
-Enable bonemeal on melon and pumpkin stems to grow the stem itself (as in vanilla).
+Enable bone meal on melon and pumpkin stems to grow the stem itself (as in vanilla).
 
 _Default: true_
 
@@ -140,7 +140,7 @@ _Default: false_
 
 `MelonBlockChance`
 
-Chance of a melon block growing in response to bonemeal on the stem.  Note that the number of surrounding dirt patches also affects the chance.
+Chance of a melon block growing in response to bone meal on the stem.  Note that the number of surrounding dirt patches also affects the chance.
 
 _Default: 0.5, Between 0.0 and 1.0_
 
@@ -148,7 +148,7 @@ _Default: 0.5, Between 0.0 and 1.0_
 
 `CustomFillFilename`
 
-JSON file that contains any custom bonemeal tranformations.  See [custom rules](https://github.com/MattJohns/BonemealControl/wiki/Custom-Rules) for format.  File should exist in main Minecraft configuration directory but you can also reference a subfolder.
+JSON file that contains any custom bone meal transformations.  See [custom rules](https://github.com/MattJohns/BonemealControl/wiki/Custom-Rules) for format.  File should exist in main Minecraft configuration directory but you can also reference a sub-folder.
 
 _Default: [empty]_
 
@@ -156,7 +156,7 @@ _Default: [empty]_
 
 `VineEnable`
 
-Enable bonemeal on vines.
+Enable bone meal on vines.
 
 _Default: false_
 
@@ -180,7 +180,7 @@ _Default: 5, Between 0 and 128_
 
 `ChorusFlowerEnable`
 
-Enable bonemeal on chorus flowers.
+Enable bone meal on chorus flowers.
 
 _Default: false_
 
@@ -188,7 +188,7 @@ _Default: false_
 
 `ChorusFlowerUpdateChance`
 
-The chance a chorus flower will perform an update when bonemeal is applied.
+The chance a chorus flower will perform an update when bone meal is applied.
 
 _Default: 0.5, Between 0.0 and 1.0_
 
