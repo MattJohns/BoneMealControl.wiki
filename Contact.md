@@ -1,4 +1,4 @@
-For bugs and suggestions [create a new issue](https://github.com/MattJohns/BonemealControl/issues/new) using the git issue tracker.
+For bugs and suggestions feel free to[create a new issue](https://github.com/MattJohns/BoneMealControl/issues/new) using the git issue tracker.
 
 Alternatively you can contact me directly at mattjohns384@gmail.com .
 
