@@ -7,3 +7,4 @@ You can disable vanilla bonemeal usage, for example prevent it being used on sap
 See the 'Configuration' section on the right side of the screen for information on setting up the mod.  By default bonemeal works normally except it is disabled for saplings and farmland plants.
 
 
+![Bonemeal used on sugarcane](https://raw.githubusercontent.com/MattJohns/BonemealControl/master/image/Sugarcane.png)
