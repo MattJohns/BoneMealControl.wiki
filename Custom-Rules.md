@@ -15,7 +15,7 @@ This is an example file that turns dirt into grass:
     			"fillBlockName": "minecraft:grass",
     			"radius": 1.0,
     			"chance": 1.0,
-    			"centerIsAlwaysFill": true,
+    			"centerIsAlwaysFill": false,
     			"surfaceIsFill": false,
     			"aboveIsRequireTransparent": true,
     			"aboveIsRequireAir": false
