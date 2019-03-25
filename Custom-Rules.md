@@ -1,4 +1,4 @@
-It's possible to define your own rules for bone meal transformations.  You can specify the type of blocks produced, a radius for the bone meal effect and whether the new blocks should sit on the surface of the old blocks or fully replace them.
+**It's possible to define your own rules for bone meal transformations.  You can specify the type of blocks produced, a radius for the bone meal effect and whether the new blocks should sit on the surface of the old blocks or fully replace them.**
 
 You'll need an additional configuration file in JSON format (as outline below).  The file can be any name and should sit in the Minecraft config folder.  Enter the name of your JSON file in the `CustomFillFilename` field of the mod's configuration file (no quotes needed).
 
