@@ -1,4 +1,6 @@
-Once the mod is run for the first time a default configuration file is created in the Minecraft 'config' folder.  There you will find the following settings that allow you to enable or disable bonemeal for various blocks.
+**Once the mod is run for the first time a default configuration file is created in the Minecraft 'config' folder.  There you will find the following settings that allow you to enable or disable bonemeal for various blocks.**
+
+The configuration can be modified and reloaded in-game using the [console commands](https://github.com/MattJohns/BoneMealControl/wiki/Console-Commands).
 
 ***
 
