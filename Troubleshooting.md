@@ -1,4 +1,4 @@
-If the mod is not working properly or custom rules are having no effect check the game's log file which is located in the minecraft 'logs' folder.  Search for 'bonemealcontrol' in the log file and see if there are any error messages.  
+**If the mod is not working properly or custom rules are having no effect check the game's log file which is located in the minecraft 'logs' folder.  Search for 'bonemealcontrol' in the log file and see if there are any error messages.  **
 
 The mod will not notify the player in-game if an error occurs, it only uses the log file.
 
