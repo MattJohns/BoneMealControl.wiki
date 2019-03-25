@@ -6,4 +6,6 @@
 
 [Troubleshooting](https://github.com/MattJohns/BonemealControl/wiki/Troubleshooting)
 
+[Console Commands](https://github.com/MattJohns/BoneMealControl/wiki/Console-Commands)
+
 [Contact](https://github.com/MattJohns/BonemealControl/wiki/Contact)
