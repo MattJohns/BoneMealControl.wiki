@@ -103,4 +103,25 @@ Grow lily pads on water:
 
 ***
 
+This example shows the use of block states.  The target block is restricted to podzol only rather than normal dirt.  The fill block is a spruce sapling rather than a normal oak sapling.  It also has a growth stage of 1 rather than the default of 0.
+
+    {
+    	"list": [
+    		{
+    			"description": "Spruce on podzol",
+    			"targetBlockName": "minecraft:dirt",
+    			"targetBlockStateText": "variant:podzol",
+    			"fillBlockName": "minecraft:sapling",
+    			"fillBlockStateText": "stage:1, variant:spruce",
+    			"radius": 1,
+    			"chance": 1.0,
+    			"centerIsAlwaysFill": true,
+    			"surfaceIsFill": true,
+    			"aboveIsRequireTransparent": true,
+    			"aboveIsRequireAir": false
+    		}
+    	]
+    }
+***
+
 [Download example configuration](https://github.com/MattJohns/BoneMealControl/tree/master/example%20configuration)
