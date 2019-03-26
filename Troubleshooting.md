@@ -6,6 +6,4 @@ The [contact page](https://github.com/MattJohns/BonemealControl/wiki/Contact) al
 
 If there is a problem with custom rules ensure the JSON syntax is correct.  JSON is very unforgiving if a single comma or bracket is in the wrong place.  In particular note that commas are not allowed on the last element of a list otherwise the entire file will be rejected by the system.  You can use the [online JSON syntax checker](https://jsonlint.com/) which will show if the formatting is correct.
 
-For custom rules some blocks cannot be used as targets such as water.  Additionally you cannot use items as target and fill blocks, they must be actual blocks that can exist in the world.
-
-Blockstate / metadata is not currently supported but will be in future versions.  That will allow you to have custom rules that place fences in certain directions etc..  Currently only the default blockstate is available for each block type.
+For custom rules some blocks cannot be used as targets.  Additionally you cannot use items as target and fill blocks, they must be actual blocks that can exist in the world.
