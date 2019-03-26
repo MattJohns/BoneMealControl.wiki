@@ -64,7 +64,9 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
     		{
     			"description": "Grow brown mushrooms on mycelium",
     			"targetBlockName": "minecraft:mycelium",
+    			"targetBlockStateText": "",
     			"fillBlockName": "minecraft:brown_mushroom",
+    			"fillBlockStateText": "",
     			"radius": 3.0,
     			"chance": 0.1,
     			"centerIsAlwaysFill": false,
@@ -75,6 +77,29 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
     	]
     }
 
+
+***
+
+Grow lily pads on water:
+
+    {
+    	"list":
+    	[
+    		{
+    			"description": "Lily pads",
+    			"targetBlockName": "minecraft:water",
+    			"targetBlockStateText": "",
+    			"fillBlockName": "minecraft:waterlily",
+    			"fillBlockStateText": "",
+    			"radius": 3.0,
+    			"chance": 0.1,
+    			"centerIsAlwaysFill": false,
+    			"surfaceIsFill": false,
+    			"aboveIsRequireTransparent": true,
+    			"aboveIsRequireAir": false
+    		}	
+    	]
+    }
 
 ***
 
