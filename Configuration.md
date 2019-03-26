@@ -2,7 +2,7 @@
 
 The configuration can be modified and reloaded in-game using the [console commands](https://github.com/MattJohns/BoneMealControl/wiki/Console-Commands).
 
-## Vanilla
+## Vanilla Blocks
 
 ***
 
@@ -54,7 +54,7 @@ _Default: true_
 
 ***
 
-## Custom
+## Custom Bone Meal Types
 
 `CactusEnable`
 
@@ -239,3 +239,13 @@ _Default: 20, Between 0 and 1000_
 Random number of seconds to add the animal's age.  This is added to the fixed increment above.
 
 _Default: 200, Between 0 and 1000_
+
+***
+
+## General
+
+`ShowDisableMessageVanilla`
+
+Display a message for the player if they attempt to use bone meal when it's disabled.  Only for vanilla bone meal usage such as saplings.
+
+_Default: false_
