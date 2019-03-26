@@ -2,9 +2,9 @@
 
 The configuration can be modified and reloaded in-game using the [console commands](https://github.com/MattJohns/BoneMealControl/wiki/Console-Commands).
 
-## Vanilla Blocks
-
 ***
+
+## Vanilla Blocks
 
 `PlantEnable`
 
