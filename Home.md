@@ -1,6 +1,6 @@
 # Bone Meal Control Documentation
 
-**Bone Meal Control is a Minecraft modification that allows you to configure the way bone meal may be used in the game.**
+**Bone Meal Control is a Minecraft 1.12 modification that allows you to configure the way bone meal may be used in the game.**
 
 You can disable vanilla bone meal usage, for example prevent it being used on saplings to grow trees.  You can also allow bone meal on blocks that aren't normally possible such as cactus and vines.
 
