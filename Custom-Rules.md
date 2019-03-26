@@ -4,6 +4,22 @@ You'll need an additional configuration file in JSON format (as outline below). 
 
 ***
 
+## Fields
+
+* `description` is not used by the mod, it is just for your own file documentation.
+* `targetBlockName` is the block you wish to use bone meal on and replace.  Make sure the mod prefix is included or `minecraft:` if it's a vanilla block.
+* `targetBlockStateText` specifies which block state required for the target to be considered valid.  For example dirt and podzol are both called "minecraft:dirt", so you can use this field to specify you only want the podzol variant.  In that case you'd enter `variant:podzol`.  See [Block States](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) for a full details of this field.
+* `fillBlockName` replaces the original block.
+* `fillBlockStateText` adds [block states](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) to the fill block.
+* `radius` defines the area that will be affected by the bone meal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
+* `chance` sets the odds of a block being converted by the bone meal.  It is specified as a decimal between 0.0 and 1.0.  When `radius` is used, `chance` will be applied separately for each block in the area.
+* `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bone meal on grass where the block you are pointing at always has tall grass or a flower grow on it.
+* `surfaceIsFill` places it on the surface of the target block rather than replaces it.  For example if you want mushrooms to grow on mycelium you would use this option.  The block is not placed if there is anything in the way.
+* `aboveIsRequireTransparent` only places the block if there is a transparent block above it.  If there is a solid block directly above the target then it doesn't get replaced.  When `surfaceIsFill` is used then it has to be transparent 2 blocks above the target instead of 1.
+* `aboveIsRequireAir` same as `aboveIsRequireTransparent` except it only places the block if there is air above the target.
+
+***
+
 This is an example file that turns dirt into grass:
 
     {
@@ -12,7 +28,9 @@ This is an example file that turns dirt into grass:
     		{
     			"description": "Turn dirt into grass",
     			"targetBlockName": "minecraft:dirt",
+    			"targetBlockStateText": "",
     			"fillBlockName": "minecraft:grass",
+    			"fillBlockStateText": "",
     			"radius": 1.0,
     			"chance": 1.0,
     			"centerIsAlwaysFill": false,
@@ -22,16 +40,6 @@ This is an example file that turns dirt into grass:
     		}	
     	]
     }
-
-* `description` is not used by the mod, it is just for your own file documentation.
-* `targetBlockName` is the block you wish to use bone meal on and replace.  Make sure the mod prefix is included or `minecraft:` if it's a vanilla block.
-* `fillBlockName` replaces the original block.
-* `radius` defines the area that will be affected by the bone meal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
-* `chance` sets the odds of a block being converted by the bone meal.  It is specified as a decimal between 0.0 and 1.0.  When `radius` is used, `chance` will be applied separately for each block in the area.
-* `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bone meal on grass where the block you are pointing at always has tall grass or a flower grow on it.
-* `surfaceIsFill` places it on the surface of the target block rather than replaces it.  For example if you want mushrooms to grow on mycelium you would use this option.  The block is not placed if there is anything in the way.
-* `aboveIsRequireTransparent` only places the block if there is a transparent block above it.  If there is a solid block directly above the target then it doesn't get replaced.  When `surfaceIsFill` is used then it has to be transparent 2 blocks above the target instead of 1.
-* `aboveIsRequireAir` same as `aboveIsRequireTransparent` except it only places the block if there is air above the target.
 
 ***
 
@@ -43,7 +51,9 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
     		{
     			"description": "Grow red mushrooms on mycelium",
     			"targetBlockName": "minecraft:mycelium",
+    			"targetBlockStateText": "",
     			"fillBlockName": "minecraft:red_mushroom",
+    			"fillBlockStateText": "",
     			"radius": 3.0,
     			"chance": 0.1,
     			"centerIsAlwaysFill": false,
