@@ -2,6 +2,8 @@
 
 The configuration can be modified and reloaded in-game using the [console commands](https://github.com/MattJohns/BoneMealControl/wiki/Console-Commands).
 
+## Vanilla
+
 ***
 
 `PlantEnable`
@@ -51,6 +53,8 @@ Enable bone meal on cocoa.
 _Default: true_
 
 ***
+
+## Custom
 
 `CactusEnable`
 
@@ -148,14 +152,6 @@ _Default: 0.5, Between 0.0 and 1.0_
 
 ***
 
-`CustomFillFilename`
-
-JSON file that contains any custom bone meal transformations.  See [custom rules](https://github.com/MattJohns/BonemealControl/wiki/Custom-Rules) for format.  File should exist in main Minecraft configuration directory but you can also reference a sub-folder.
-
-_Default: [empty]_
-
-***
-
 `VineEnable`
 
 Enable bone meal on vines.
@@ -195,3 +191,51 @@ The chance a chorus flower will perform an update when bone meal is applied.
 _Default: 0.5, Between 0.0 and 1.0_
 
 ***
+
+`CustomFillFilename`
+
+JSON file that contains any custom bone meal transformations.  See [custom rules](https://github.com/MattJohns/BonemealControl/wiki/Custom-Rules) for format.  File should exist in main Minecraft configuration directory but you can also reference a sub-folder.
+
+_Default: [empty]_
+
+***
+
+## Animals
+
+`ZombieEnable`
+
+Enable bone meal on baby zombies.
+
+_Default: false_
+
+***
+
+`ZombieAdultChance`
+
+The chance a baby zombie will become an adult when bone meal is applied.
+
+_Default: 0.25, Between 0.0 and 1.0_
+
+***
+
+`AnimalEnable`
+
+Enable bone meal on baby animals.
+
+_Default: false_
+
+***
+
+`AnimalAgeIncrement`
+
+Fixed number of seconds to add the animal's age for each bone meal application
+
+_Default: 20, Between 0 and 1000_
+
+***
+
+`AnimalAgeRandomIncrement`
+
+Random number of seconds to add the animal's age.  This is added to the fixed increment above.
+
+_Default: 200, Between 0 and 1000_
