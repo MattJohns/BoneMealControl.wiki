@@ -1,6 +1,6 @@
 ## Overview
 
-Custom rules allow you specify not only the block but also the different ways that block can exist in the game.  For example a furnace can point in any direction.  Minecraft represents this using *block states*.
+Custom rules allow you specify not only the block but also the different ways that block can exist in the game.  For example a furnace can point in any direction.  Minecraft represents this using **block states**.
 
 You can find a full list of valid block states on the [Minecraft Wiki](https://minecraft.gamepedia.com/Block_states).  An easier way to check block states is simply pressing F3 in-game:
 
