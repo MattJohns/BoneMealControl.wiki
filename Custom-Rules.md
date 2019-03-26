@@ -94,9 +94,9 @@ Grow lily pads on water:
     			"radius": 3.0,
     			"chance": 0.1,
     			"centerIsAlwaysFill": false,
-    			"surfaceIsFill": false,
-    			"aboveIsRequireTransparent": true,
-    			"aboveIsRequireAir": false
+    			"surfaceIsFill": true,
+    			"aboveIsRequireTransparent": false,
+    			"aboveIsRequireAir": true
     		}	
     	]
     }
