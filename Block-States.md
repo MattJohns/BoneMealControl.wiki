@@ -10,7 +10,7 @@ In the image above you can see the furnace's block state on the right of the scr
 
 ## Syntax
 
-Block states are specified by a name and a value with a colon separating them.  Multiple states are separated by a comma.  So in the case of a piston the format would be `facing:east, extended:true` .
+Block states are specified by a name and a value with a colon separating them.  Multiple states are separated by a comma.  So in the case of a piston the format would be `facing:east, extended:true`.
 
 Note there are no quotes or brackets needed around individual values.  Just name:value, name:value etc..  However the entire block state should be enclosed in double quotes in the custom rules file, like all other JSON text elements.
 
@@ -26,6 +26,6 @@ The target block state is effectively the criteria you wish to match for the tar
 
 The fill block is used to replace the target block when bone meal is applied.  If block state is left empty then the default block state is used.  In the case of dirt blocks the default is `variant:dirt` so dirt will be placed, not podzol.
 
-Just as above, if you wanted to replace something with podzol you would specify it with the block state `"fillBlockStateText" "variant:podzol"`.
+Just as above, if you wanted to replace something with podzol you would specify it with the block state `"fillBlockStateText": "variant:podzol"`.
 
 Note that some block states are only valid under certain conditions.  Even though dirt has a block state property `snowy=true`, it will be placed in the world as grass unless there is a snow layer on top of it.  Fences are similar in that their block states are determined by the neighboring fence connections.  It's not possible to force it to be a certain state.
