@@ -176,6 +176,38 @@ _Default: 5, Between 0 and 128_
 
 ***
 
+`JungleLogEnable`
+
+Enable bone meal on jungle logs to create cocoa.
+
+_Default: false_
+
+***
+
+`JungleLogChance`
+
+Chance of a cocoa growing in response to bone meal on the log.  The chance is affected by the number of surrounding air blocks.
+
+_Default: 0.5, Between 0.0 and 1.0_
+
+***
+
+`JungleLeafEnable`
+
+Enable bone meal on jungle leaves to create vines.
+
+_Default: false_
+
+***
+
+`JungleLeafChance`
+
+Chance of a vine growing in response to bone meal on the leaf.  The chance is affected by the number of surrounding air blocks.
+
+_Default: 0.5, Between 0.0 and 1.0_
+
+***
+
 `ChorusFlowerEnable`
 
 Enable bone meal on chorus flowers.
