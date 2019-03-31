@@ -20,7 +20,7 @@ Note there are no quotes or brackets needed around individual values.  Just name
 
 The target block is the one you wish to apply bone meal on.  The block state specifies which blocks are valid targets.
 
-If you want to your custom rule to only work with podzol and not dirt you would use `"targetBlockStateText": "variant:podzol"`.  If the block state is left empty then it will apply to both dirt and podzol.
+If you want to your custom rule to only work with podzol and not dirt you would use `"targetBlockState": "variant:podzol"`.  If the block state is left empty then it will apply to both dirt and podzol.
 
 The target block state is effectively the criteria you wish to match for the target block.
 
@@ -28,6 +28,6 @@ The target block state is effectively the criteria you wish to match for the tar
 
 The fill block is used to replace the target block when bone meal is applied.  If block state is left empty then the default block state is used.  In the case of dirt blocks the default is `variant:dirt` so dirt will be placed, not podzol.
 
-Just as above, if you wanted to replace something with podzol you would specify it with the block state `"fillBlockStateText": "variant:podzol"`.
+Just as above, if you wanted to replace something with podzol you would specify it with the block state `"fillBlockState": "variant:podzol"`.
 
 Note that some block states are only valid under certain conditions.  Even though dirt has a block state property `snowy=true`, it will be placed in the world as grass unless there is a snow layer on top of it.  Fences are similar in that their block states are determined by the neighboring fence connections.  It's not possible to force it to be a certain state.
