@@ -8,9 +8,9 @@ You'll need an additional configuration file in JSON format (as outlined below).
 
 * `description` is not used by the mod, it is just for your own file documentation.
 * `targetBlockName` is the block you wish to use bone meal on and replace.  Make sure the mod prefix is included or `minecraft:` if it's a vanilla block.
-* `targetBlockStateText` specifies which block state required for the target to be considered valid.  For example dirt and podzol are both called "minecraft:dirt", so you can use this field to specify you only want the podzol variant.  In that case you'd enter `variant:podzol`.  See [Block States](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) for a full details of this field.
+* `targetBlockState` specifies which block state required for the target to be considered valid.  For example dirt and podzol are both called "minecraft:dirt", so you can use this field to specify you only want the podzol variant.  In that case you'd enter `variant:podzol`.  See [Block States](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) for a full details of this field.
 * `fillBlockName` replaces the original block.
-* `fillBlockStateText` adds [block states](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) to the fill block.
+* `fillBlockState` adds [block states](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) to the fill block.
 * `radius` defines the area that will be affected by the bone meal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
 * `chance` sets the odds of a block being converted by the bone meal.  It is specified as a decimal between 0.0 and 1.0.  When `radius` is used, `chance` will be applied separately for each block in the area.
 * `centerIsAlwaysFill` forces the target block to always get replaced, regardless of chance.  It is similar to vanilla bone meal on grass where the block you are pointing at always has tall grass or a flower grow on it.
@@ -28,9 +28,9 @@ This is an example file that turns dirt into grass:
     		{
     			"description": "Turn dirt into grass",
     			"targetBlockName": "minecraft:dirt",
-    			"targetBlockStateText": "",
+    			"targetBlockState": "",
     			"fillBlockName": "minecraft:grass",
-    			"fillBlockStateText": "",
+    			"fillBlockState": "",
     			"radius": 1.0,
     			"chance": 1.0,
     			"centerIsAlwaysFill": false,
@@ -51,9 +51,9 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
     		{
     			"description": "Grow red mushrooms on mycelium",
     			"targetBlockName": "minecraft:mycelium",
-    			"targetBlockStateText": "",
+    			"targetBlockState": "",
     			"fillBlockName": "minecraft:red_mushroom",
-    			"fillBlockStateText": "",
+    			"fillBlockState": "",
     			"radius": 3.0,
     			"chance": 0.1,
     			"centerIsAlwaysFill": false,
@@ -64,9 +64,9 @@ This example grows mushrooms on mycelium.  It shows an example where multiple ru
     		{
     			"description": "Grow brown mushrooms on mycelium",
     			"targetBlockName": "minecraft:mycelium",
-    			"targetBlockStateText": "",
+    			"targetBlockState": "",
     			"fillBlockName": "minecraft:brown_mushroom",
-    			"fillBlockStateText": "",
+    			"fillBlockState": "",
     			"radius": 3.0,
     			"chance": 0.1,
     			"centerIsAlwaysFill": false,
@@ -88,9 +88,9 @@ Grow lily pads on water:
     		{
     			"description": "Lily pads",
     			"targetBlockName": "minecraft:water",
-    			"targetBlockStateText": "",
+    			"targetBlockState": "",
     			"fillBlockName": "minecraft:waterlily",
-    			"fillBlockStateText": "",
+    			"fillBlockState": "",
     			"radius": 3.0,
     			"chance": 0.1,
     			"centerIsAlwaysFill": false,
@@ -110,9 +110,9 @@ This example shows the use of block states.  The target block is restricted to p
     		{
     			"description": "Spruce on podzol",
     			"targetBlockName": "minecraft:dirt",
-    			"targetBlockStateText": "variant:podzol",
+    			"targetBlockState": "variant:podzol",
     			"fillBlockName": "minecraft:sapling",
-    			"fillBlockStateText": "stage:1, variant:spruce",
+    			"fillBlockState": "stage:1, type:spruce",
     			"radius": 1,
     			"chance": 1.0,
     			"centerIsAlwaysFill": true,
