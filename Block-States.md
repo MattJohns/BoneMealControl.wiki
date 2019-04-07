@@ -30,4 +30,4 @@ The fill block is used to replace the target block when bone meal is applied.  I
 
 Just as above, if you wanted to replace something with podzol you would specify it with the block state `"fillBlockState": "variant:podzol"`.
 
-Note that some block states are only valid under certain conditions.  Even though dirt has a block state property `snowy=true`, it will be placed in the world as grass unless there is a snow layer on top of it.  Fences are similar in that their block states are determined by the neighboring fence connections.  It's not possible to force it to be a certain state.
+Note that some block states are only valid under certain conditions.  Even though dirt has a block state property `snowy=true`, it will be placed in the world as normal dirt unless there is a snow layer on in the space above it.  Fences are similar in that their block states are determined by the neighboring fence connections.  It's not possible to force it to be a certain state.
