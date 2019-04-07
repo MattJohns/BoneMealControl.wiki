@@ -8,7 +8,7 @@ You'll need an additional configuration file in JSON format (as outlined below).
 
 * `description` is not used by the mod, it is just for your own file documentation.
 * `targetBlockName` is the block you wish to use bone meal on and replace.  Make sure the mod prefix is included or `minecraft:` if it's a vanilla block.
-* `targetBlockState` specifies which block state required for the target to be considered valid.  For example dirt and podzol are both called "minecraft:dirt", so you can use this field to specify you only want the podzol variant.  In that case you'd enter `variant:podzol`.  See [Block States](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) for a full details of this field.
+* `targetBlockState` specifies which block state required for the target to be considered valid.  For example dirt and podzol are both called "minecraft:dirt", so you can use this field to specify you only want the podzol variant.  In that case you'd enter `variant:podzol`.  See [Block States](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) for full details of this field.
 * `fillBlockName` replaces the original block.
 * `fillBlockState` adds [block states](https://github.com/MattJohns/BoneMealControl/wiki/Block-States) to the fill block.
 * `radius` defines the area that will be affected by the bone meal.  Only blocks of the target type are included.  This is a decimal length from the center of the surrounding blocks to the center of the target block.
