@@ -2,5 +2,5 @@
 
 Alternatively you can contact me directly at mattjohns384@gmail.com .
 
-If you have a Curse / Twitch account you can add bugs reports and suggestions to https://minecraft.curseforge.com/projects/bonemeal-control .
+If you have a Curse / Twitch account you can add bug reports and suggestions to https://minecraft.curseforge.com/projects/bonemeal-control .
 
